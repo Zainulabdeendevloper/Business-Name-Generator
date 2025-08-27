@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Name Generator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 { color: #242424; }
+    #result {
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin-top: 20px;
+      color: #222;
+      background: #c0aeae;
+      padding: 15px;
+      border-radius: 8px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+    <h1>Business Name Generator</h1>
+    <p id="result"></p>   
+        <script>
+            let adjectives = [
+  "Crazy", "Amazing", "Fire", "Super", "I", "Smart", "Happy", "Royal", "Golden", "Fresh",
+  "Fast", "Bright", "Cool", "Hot", "Shiny", "Strong", "Perfect", "Brave", "Epic", "Classic",
+  "Magic", "Sharp", "Next", "Ultra", "Prime", "Max", "Mini", "Mega", "Elite", "Lucky",
+  "Wild", "Bold", "Urban", "Silver", "Diamond", "New", "Big", "Best", "Power", "Master",
+  "Fancy", "Trendy", "Dynamic", "Young", "Rich", "Pure", "Alpha", "Beta", "Omega", "Turbo",
+  "Chill", "Rapid", "Freshest", "Sharpest", "Royalest", "Sunny", "Moon", "Star", "Sky", "Galaxy",
+  "Cosmic", "Electric", "Digital", "Virtual", "Smartest", "Superb", "NextGen", "Global", "Modern", "Future",
+  "Dream", "HappyGo", "Unique", "United", "Mighty", "Boldest", "Epicest", "Savage", "Noble", "Victory",
+  "Brilliant", "Creative", "Brightest", "Vision", "Legend", "PrimeX", "Supreme", "Infinity", "Genius", "True",
+  "Honest", "FreshX", "RapidX", "Hyper", "Flash", "DynamicX", "MagicX", "Blue", "Red", "Green"
+];
+
+let shopNames = [
+  "Engine", "Food", "Garments", "Store", "Shop", "Bakery", "Mart", "Cloth", "Shoes",
+  "Electronics", "Mobile", "Laptop", "Games", "Stationery", "Cosmetics", "Jewels", "Fashion", "Cafe", "Juice",
+  "Burger", "Pizza", "Toys", "Sports", "Fitness", "Health", "Books", "School", "College", "University",
+  "Phones", "Bags", "Watches", "Perfumes", "Cars", "Bikes", "Motors", "Travel", "Tours", "Hotels",
+  "Resorts", "Furniture", "Decor", "Kitchen", "Tools", "Gadgets", "Cameras", "Drinks", "Snacks", "Icecream",
+  "Barber", "Salon", "Makeup", "Gaming", "Pub", "Club", "Lounge", "Bar", "Restaurant", "Dairy",
+  "Meat", "Fish", "Chicken", "Veggies", "Fruits", "Market", "Outlet", "Supermart", "Hypermart", "Mall",
+  "Bazaar", "ShopX", "Garage", "Repair", "Clinic", "Hospital", "Pharmacy", "Medical", "Pet", "Zoo",
+  "Farm", "Factory", "Station", "Stop", "Service", "Network", "Bank", "Office", "Company", "StoreX"
+];
+
+let anotherwrold = [
+  "Bros", "Limited", "Hub", "World", "House", "Kingdom", "Empire", "Zone", "Arena", "Heaven",
+  "Point", "Place", "Center", "Base", "Nest", "Planet", "Galaxy", "Universe", "Tower", "Corner",
+  "Heights", "Valley", "Group", "Club", "Team", "Association", "Network", "Agency", "Co", "Corporation",
+  "Systems", "Solutions", "Lab", "Studio", "Factory", "Works", "Industries", "Creations", "Makers", "Build",
+  "Builders", "Collective", "Crew", "Squad", "Partners", "Connections", "Lines", "Express", "Chain", "Street",
+  "Avenue", "Lane", "Spot", "Block", "Park", "Garden", "WorldX", "Max", "Prime", "Nation",
+  "Dynasty", "Castle", "Hall", "Cottage", "Shack", "Lodge", "Resort", "Villa", "Mansion", "Palace",
+  "Land", "Island", "Shore", "Port", "Harbor", "Dock", "Station", "Depot", "ArenaX", "Global",
+  "ClubX", "HubX", "Union", "Alliance", "League", "Circle", "NetworkX", "Community", "Village", "Town"
+];
+
+
+function randomWorld(list) {
+    let randomindex = Math.floor(Math.random() * list.length);
+    return list[randomindex];
+
+}
+
+
+let bussinessName = randomWorld(adjectives) + " " + randomWorld(shopNames) + " " + randomWorld(anotherwrold);
+
+
+document.getElementById("result").innerText = "Your Business Name: " + bussinessName;
+
+        </script>
+</body>
+</html>
